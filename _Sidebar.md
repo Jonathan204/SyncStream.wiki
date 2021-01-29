@@ -1,5 +1,6 @@
 *  [Home](https://github.com/Jonathan204/COMP4350/wiki)
 *  [Proposal](https://github.com/Jonathan204/SyncStream/wiki/Proposal)  
+*  [Core Features](https://github.com/Jonathan204/SyncStream/wiki/Core-Features)
 *  [Setup](https://github.com/Jonathan204/COMP4350/wiki/Setup)  
 *  [Language and Tools](https://github.com/Jonathan204/SyncStream/wiki/Languages-and-Tools)
    *  [Testing Framework](https://github.com/Jonathan204/SyncStream/wiki/Testing-Framework)
