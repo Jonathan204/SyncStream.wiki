@@ -11,8 +11,20 @@
 * Discussed main user stories for our project
 ##
 ### January 28th, 2021
-* Time: 5:15pm - 
+* Time: 5:15pm - 8:00pm
 * Participants: Everyone
 ### Topics Discussed
 * Setup Github Wiki
-* 
+* We did our first practice pull requests
+* Created format for branch names and issue names
+##
+### January 29th, 2021
+* Time: 1:00pm - 
+* Participants: Everyone
+### Topics Discussed
+* Met with TA to discuss our project idea
+* Decided our tech stack for the project
+* Put together a rough draft for our project proposal
+* Researched multiple libraries and frameworks
+* Michael learned React (in 15 minutes)
+* Updated Wiki and formatting
