@@ -1,4 +1,5 @@
 *  [Home](https://github.com/Jonathan204/COMP4350/wiki)
 *  [Proposal](https://github.com/Jonathan204/SyncStream/wiki/Proposal)  
 *  [Setup](https://github.com/Jonathan204/COMP4350/wiki/Setup)  
+*  [Language and Tools](https://github.com/Jonathan204/SyncStream/wiki/Languages-and-Tools)
 *  [Meetings](https://github.com/Jonathan204/COMP4350/wiki/Meetings)
