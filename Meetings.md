@@ -9,3 +9,10 @@
 * Discussing what coding languages to use
 * Brainstormed project ideas
 * Discussed main user stories for our project
+##
+### January 28th, 2021
+* Time: 5:15pm - 
+* Participants: Everyone
+### Topics Discussed
+* Setup Github Wiki
+* 
