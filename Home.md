@@ -1,6 +1,6 @@
 # Welcome to the project wiki!
 ## Overview
-This is where we will write the overview of our project
+SyncStream is a music sharing system which allows music lovers to find new music. It does this by having an interactive map, which shows what other users are listening to. This provides the user the ability to see what people around them are listening to and enables the opportunity to grow their music library.
 ## Team Members
 | Name       | Github Username           |
 | ------------- |:-------------:|
