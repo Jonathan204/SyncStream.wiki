@@ -19,7 +19,7 @@
 * Created format for branch names and issue names
 ##
 ### January 29th, 2021
-* Time: 1:00pm - 
+* Time: 1:00pm - 5:00pm
 * Participants: Everyone
 ### Topics Discussed
 * Met with TA to discuss our project idea
@@ -28,3 +28,9 @@
 * Researched multiple libraries and frameworks
 * Michael learned React (in 15 minutes)
 * Updated Wiki and formatting
+##
+### February 2nd, 2021
+* Time: 5:15pm - 
+* Participants: Everyone
+### Topics Discussed
+*
