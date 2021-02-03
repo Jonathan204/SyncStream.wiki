@@ -30,7 +30,10 @@
 * Updated Wiki and formatting
 ##
 ### February 2nd, 2021
-* Time: 5:15pm - 
+* Time: 5:15pm - 7:00pm
 * Participants: Everyone
 ### Topics Discussed
-*
+* Worked on Powerpoint presentation
+* Tidied up Github Repository
+* Booked the Sprint 1 evaluation time
+* Further adjusted the project proposal
