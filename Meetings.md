@@ -9,6 +9,7 @@
 * Discussing what coding languages to use
 * Brainstormed project ideas
 * Discussed main user stories for our project
+* Planned next meeting time
 ##
 ### January 28th, 2021
 * Time: 5:15pm - 8:00pm
@@ -17,6 +18,7 @@
 * Setup Github Wiki
 * We did our first practice pull requests
 * Created format for branch names and issue names
+* Planned next meeting time
 ##
 ### January 29th, 2021
 * Time: 1:00pm - 5:00pm
@@ -28,6 +30,7 @@
 * Researched multiple libraries and frameworks
 * Michael learned React (in 15 minutes)
 * Updated Wiki and formatting
+* Planned next meeting time
 ##
 ### February 2nd, 2021
 * Time: 5:15pm - 7:00pm
@@ -37,3 +40,4 @@
 * Tidied up Github Repository
 * Booked the Sprint 1 evaluation time
 * Further adjusted the project proposal
+* Planned next meeting time
