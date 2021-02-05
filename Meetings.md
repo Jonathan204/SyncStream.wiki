@@ -41,3 +41,11 @@
 * Booked the Sprint 1 evaluation time
 * Further adjusted the project proposal
 * Planned next meeting time
+##
+### February 5th, 2021
+ * Time: 2:00pm - 2:30pm
+ * Participants: Everyone
+### Topics Discussed
+ * Met with TA for Sprint Evaluation
+ * Made small changes to wiki
+ * Planned next meeting time to prepare for presentation
