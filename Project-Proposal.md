@@ -1,8 +1,11 @@
 ## Project Summary
-SyncStream is a music sharing system which allows music lovers to find new music. It does this by having an interactive map, which shows what other users are listening to. This provides the user the ability to see what people around them are listening to and enables the opportunity to grow their music library.
+SyncStream is a music sharing system which allows music lovers to find new music. It does this by having an interactive map, which shows what other users are listening to. This provides the user the ability to see what people around them are listening to and enables the opportunity to grow their music library.  
+
 The service is designed for anyone who is bored with their current music library and wants a new way to expand it. It will allow users to create an account that links with a Spotify account (more streaming services in the future), browse the map to find other users and see what they’re listening to. 
-To provide the best experience the application will link with the user’s Spotify. The app will need to maintain information such as, which song they’re currently listening to, details about the song, and other songs they have recently listened to.This information is required to properly assist the user to find new music catered to them. 
-SyncStream is envisioned to be a web application, which will be accessible to anyone with a web browser. Our system will be an improvement to discovering new music compared to existing software because it's a fresh and simple idea, with a streamlined interface. It will focus on ease of use which will make it accessible to almost anyone.
+To provide the best experience the application will link with the user’s Spotify. The app will need to maintain information such as, which song they’re currently listening to, details about the song, and other songs they have recently listened to.This information is required to properly assist the user to find new music catered to them.   
+
+SyncStream is envisioned to be a web application, which will be accessible to anyone with a web browser. Our system will be an improvement to discovering new music compared to existing software because it's a fresh and simple idea, with a streamlined interface. It will focus on ease of use which will make it accessible to almost anyone.  
+
 ## Stakeholders
 Stakeholders for the project include:
  * People looking to discover new music
