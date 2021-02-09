@@ -49,3 +49,11 @@
  * Met with TA for Sprint Evaluation
  * Made small changes to wiki
  * Planned next meeting time to prepare for presentation
+##
+### February 8th, 2021
+ * Time: 3:30pm - 6:30pm
+ * Participants: Everyone
+### Topics Discussed
+ * Improved our powerpoint for our presentation
+ * Practiced presenting
+ * Added Express to our tech stack
