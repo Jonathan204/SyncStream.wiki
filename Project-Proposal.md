@@ -23,6 +23,7 @@ Stakeholders for the project include:
 ## Technologies
  * React
  * Node.js
+ * Express.js
  * MongoDB
  * Jest 
  * Google Maps API
