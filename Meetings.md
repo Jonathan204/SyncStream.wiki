@@ -57,3 +57,8 @@
  * Improved our powerpoint for our presentation
  * Practiced presenting
  * Added Express to our tech stack
+# Sprint 2
+### February 9th, 2021
+ * Time: 5:20pm - 
+ * Participants: Everyone
+### Topics Discussed
