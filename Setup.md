@@ -3,8 +3,8 @@
 2. The first powershell terminal needs to:
 * cd client
 * npm install
-* npm run
+* npm start
 3. The second powershell terminal needs to:
 * cd server
 * npm install
-* npm run
+* npm start
