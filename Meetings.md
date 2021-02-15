@@ -63,4 +63,12 @@
  * Participants: Everyone
 ### Topics Discussed
  * Setup the MERN stack
-
+##
+### February 15th, 2021
+ * Time: 11:00am - 1:00pm
+ * Participants: Everyone
+### Topics Discussed
+ * Planned features to be delivered for Sprint 2
+ * Made frontend's draft
+ * Divided user stories into tasks
+ 
