@@ -71,4 +71,12 @@
  * Planned features to be delivered for Sprint 2
  * Made frontend's draft
  * Divided user stories into tasks
- 
+ ##
+### February 18th, 2021
+* Time: 3:00 - 5:00pm
+* Participants: Everyone
+### Topics Discussed
+* Page layout
+* Updates on branches
+* Did some pair programming and pull requests
+
