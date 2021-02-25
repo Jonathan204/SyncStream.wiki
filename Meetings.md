@@ -86,4 +86,11 @@
 ### Topics Discussed
 * Discussed profile layout
 * Pair programming and refactoring
+ ##
+### February 24th, 2021
+* Time: 11:30am - TBD
+* Participants: Cole, Michael, Chris, Jonathan
+### Topics Discussed
+* Pair programming, debugging, refactoring
+* Discussed architecture and design diagrams
 
