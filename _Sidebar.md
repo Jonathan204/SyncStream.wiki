@@ -2,6 +2,7 @@
 *  [Project Proposal](https://github.com/Jonathan204/SyncStream/wiki/Project-Proposal)  
 *  [Core Features](https://github.com/Jonathan204/SyncStream/wiki/Core-Features)
 *  [Design and Architecture](https://github.com/Jonathan204/SyncStream/wiki/Design-And-Architecture)
+   *  [Block Diagram](https://github.com/Jonathan204/SyncStream/wiki/Block-Diagram)
    *  [Class Diagram](https://github.com/Jonathan204/SyncStream/wiki/Class-Diagram)
    *  [Sequence Diagram](https://github.com/Jonathan204/SyncStream/wiki/Sequence-Diagram)
 *  [Setup](https://github.com/Jonathan204/COMP4350/wiki/Setup)  
