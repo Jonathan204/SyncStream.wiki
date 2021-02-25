@@ -71,7 +71,7 @@
  * Planned features to be delivered for Sprint 2
  * Made frontend's draft
  * Divided user stories into tasks
- ##
+##
 ### February 18th, 2021
 * Time: 3:00 - 5:00pm
 * Participants: Everyone
@@ -79,18 +79,19 @@
 * Page layout
 * Updates on branches
 * Did some pair programming and pull requests
- ##
+##
 ### February 21st, 2021
 * Time: 8:00pm - 2:00am
 * Participants: Cole, Michael, Chris
 ### Topics Discussed
 * Discussed profile layout
 * Pair programming and refactoring
- ##
+##
 ### February 24th, 2021
-* Time: 11:30am - TBD
-* Participants: Cole, Michael, Chris, Jonathan
+* Time: 11:30am - 7:00pm, 10:00pm-3:00am
+* Participants: Everyone
 ### Topics Discussed
 * Pair programming, debugging, refactoring
 * Discussed architecture and design diagrams
+* Added CI Actions to the github repository
 
