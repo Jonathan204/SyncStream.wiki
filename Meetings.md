@@ -94,4 +94,11 @@
 * Pair programming, debugging, refactoring
 * Discussed architecture and design diagrams
 * Added CI Actions to the github repository
-
+##
+### February 25th, 2021
+* Time: 5:00pm - 8:30pm
+* Participants: Everyone
+### Topics Discussed
+* Finalized sprint 2 documentation
+* Cleaned up project board and tasks
+* Updated wiki with diagrams
