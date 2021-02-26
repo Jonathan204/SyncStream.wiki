@@ -2,7 +2,7 @@
 ## ChangeLog
 |    Version    | Change Date  |    By  | Description |
 |:-------------:|:------------:| :-----:|:-----------:|
-|     1.0       | 02/24/2021   | Editor | Description |
+|     1.0       | 02/25/2021   | Michael | Created Initial Plan|
 |               |              |        |             |
 |               |              |        |             |
 
@@ -23,22 +23,18 @@
 - [Terms/Acronyms](#terms)
 
 ## Introduction <a name="introduction"></a>
-Brief introduction of the test strategies, process, workflow and methodologies used for the project
+Because of our agile development process, we're taking on an incremental testing strategy. In this project we'll be  
+implementing unit tests, integration tests, and system tests.
 
 ### Scope <a name="scope"></a>
 #### In-Scope <a name="inscope"></a>
-Scope defines the features, functional or non-functional requirements of the software that will be tested 
-#### Out-of-Scope <a name="outscope"></a>
-Out-Of-Scope defines the features, functional or non-functional requirements of the software that will NOT be tested
+We'll be testing the frontend components, backend calls, and the seams between them.
+#### Out-of-Scope <a name="outscope"></a>  
 
 ### Quality Objective <a name="quality"></a>
-Here make a mention of the overall objective that you plan to achieve without your testing.
-
-Some objectives of your testing project could be
-
-* Ensure the Application Under Test conforms to functional and nonfunctional requirements
-* Ensure the AUT meets the quality specifications defined by the client
-* Bugs/issues are identified and fixed before go live
+* Bugs/issues are identified and fixed before they are introduced into the main branch.
+* Ensure application can successfully handle errors.  
+* We hope to achieve exceptional working software quality.  
 
 ### Roles and Responsibilities <a name="roles"></a>
 
@@ -51,10 +47,10 @@ Some objectives of your testing project could be
 
 ## Test Methodology <a name="methodology"></a>
 ### Overview <a name="testoverview"></a>
-Our project will implement unit tests, integration tests, and system tests. This will give us the ability to deeply analyze all part of the system, assuring its completeness 
+Our project will implement unit tests, integration tests, and system tests. This will give us the ability to deeply analyze all part of the system,  assuring its completeness  
 
 ### Test Levels <a name="levels"></a>
-Unit tests will be our main primary way of testing the individual components of our system. We can then use integration tests as a way to ensure these components are interacting with each other in the way we expect. Finally, we will introduce system or acceptance tests as a final check to guarantee the system is functioning properly at the user level. .  
+Unit tests will be our main primary way of testing the individual components of our system. We can then use integration tests as a way to ensure these   components are interacting with each other in the way we expect. Finally, we will introduce system or acceptance tests as a final check to guarantee the   system is functioning properly at the user level.  
 
 ### Test Completeness <a name="completeness"></a>
 A few criteria to check Test Completeness would be
@@ -65,25 +61,23 @@ A few criteria to check Test Completeness would be
 * All files have a consistent appearance with prettier
 
 ## Test Deliverables <a name="deliverables"></a>
-* Test Plan
-* Test Cases 
-* Requirement Traceability Matrix
-* Bug Reports
+* Test Plan  
+* Test Cases   
+* Bug Reports  
 
 ## Resource & Environment Needs <a name="resources"></a>
 ### Testing Tools <a name="tools"></a>
 List of tools required to test the project:
 * Testing library: Jest
 * Automation Tools: Github Workflow-NodeCI
+* Code Cleanliness: Prettier 
  
-### Test Environment <a name="environments"></a>
-It mentions the minimum hardware requirements that will be used to test the Application.  
-Following software’s are required in addition to client-specific software. 
+### Test Environment <a name="environments"></a>  
+Following software’s are required in addition to client-specific software.   
 * Windows 10
 * Github Workflow - NodeCI
 
 ## Terms/Acronyms <a name="terms"></a>
-Make a mention of any terms or acronyms used in the project
 
 |  TERM/ACRONYM |           DEFINITION          |
 |:-------------:|:-----------------------------:|
