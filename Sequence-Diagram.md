@@ -22,7 +22,7 @@
 
 [Issue 22](https://github.com/Jonathan204/SyncStream/issues/22)
 
-![User Story #22](https://user-images.githubusercontent.com/66435041/109241630-44a37300-779f-11eb-976f-19998e8a394f.jpg)
+![User Story #22](https://user-images.githubusercontent.com/66435041/109242814-6f8ec680-77a1-11eb-9a2d-1cc82486272c.jpg)
 
 [Issue 23](https://github.com/Jonathan204/SyncStream/issues/23)
 
@@ -50,7 +50,7 @@
 
 [Issue 32](https://github.com/Jonathan204/SyncStream/issues/32)
 
-![User Story #32](https://user-images.githubusercontent.com/66435041/109241655-4ff69e80-779f-11eb-81c3-18046a398163.jpg)
+![User Story #32](https://user-images.githubusercontent.com/66435041/109242722-41a98200-77a1-11eb-9b6b-bb3481c3829a.jpg)
 
 [Issue 48](https://github.com/Jonathan204/SyncStream/issues/48)
 
