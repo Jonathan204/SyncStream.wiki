@@ -28,7 +28,7 @@ implementing unit tests, integration tests, and system tests.
 
 ### Scope <a name="scope"></a>
 #### In-Scope <a name="inscope"></a>
-We'll be testing the frontend components, backend calls, and the seams between them.
+We'll be testing the frontend components, backend calls, the seams between the architecture layers and API calls.
 #### Out-of-Scope <a name="outscope"></a>  
 
 ### Quality Objective <a name="quality"></a>
