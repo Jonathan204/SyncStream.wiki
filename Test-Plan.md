@@ -30,7 +30,7 @@ implementing unit tests, integration tests, and system tests.
 #### In-Scope <a name="inscope"></a>
 We'll be testing the frontend components, backend calls, the seams between the architecture layers and API calls.
 #### Out-of-Scope <a name="outscope"></a>  
-
+We'll not be directly testing 3rd party API's like Google Maps and Spotify's API.
 ### Quality Objective <a name="quality"></a>
 * Bugs/issues are identified and fixed before they are introduced into the main branch.
 * Ensure application can successfully handle errors.  
