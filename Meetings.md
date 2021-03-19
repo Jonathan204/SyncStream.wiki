@@ -102,3 +102,11 @@
 * Finalized sprint 2 documentation
 * Cleaned up project board and tasks
 * Updated wiki with diagrams
+# Sprint 3
+### March 19th, 2021
+* Time: 8:00pm - 1:00am
+* Participants: Everyone
+### Topics Discussed
+* Solved bugs together with pair programming
+* Discussed testing framework for acceptance tests
+* Cleaned up code
