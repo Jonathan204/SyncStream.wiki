@@ -103,6 +103,12 @@
 * Cleaned up project board and tasks
 * Updated wiki with diagrams
 # Sprint 3
+### March 8th, 2021
+* Time: 7:00pm - 10:00pm
+* Participants: Everyone
+### Topics Discussed
+* Pair programming
+* Set up testing framework
 ### March 19th, 2021
 * Time: 8:00pm - 1:00am
 * Participants: Everyone
