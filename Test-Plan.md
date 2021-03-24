@@ -70,6 +70,7 @@ A few criteria to check Test Completeness would be
 List of tools required to test the project:
 * Testing library: Jest
 * Automation Tools: Github Workflow-NodeCI
+* Acceptance Test tool: Cypress
 * Code Cleanliness: Prettier 
  
 ### Test Environment <a name="environments"></a>  
