@@ -110,3 +110,9 @@
 * Solved bugs together with pair programming
 * Discussed testing framework for acceptance tests
 * Cleaned up code
+### March 24th, 2021
+* Time: 3:00pm - 6:00pm
+* Participants: Everyone
+### Topics Discussed
+* Pair programmed working on acceptance tests
+* Clean-up some of the github board for the end of sprint 3
