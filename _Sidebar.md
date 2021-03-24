@@ -10,4 +10,5 @@
    *  [Testing Framework](https://github.com/Jonathan204/SyncStream/wiki/Testing-Framework)
 *  [Test Plan](https://github.com/Jonathan204/SyncStream/wiki/Test-Plan)
    *  [Acceptence Tests](https://github.com/Jonathan204/SyncStream/wiki/Acceptence-Tests)
+   *  [Run Tests](https://github.com/Jonathan204/SyncStream/wiki/Run-Tests)
 *  [Meetings](https://github.com/Jonathan204/COMP4350/wiki/Meetings)
