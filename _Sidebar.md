@@ -9,4 +9,5 @@
 *  [Language and Tools](https://github.com/Jonathan204/SyncStream/wiki/Languages-and-Tools)
    *  [Testing Framework](https://github.com/Jonathan204/SyncStream/wiki/Testing-Framework)
 *  [Test Plan](https://github.com/Jonathan204/SyncStream/wiki/Test-Plan)
+   *  [Acceptence Tests](https://github.com/Jonathan204/SyncStream/wiki/Acceptence Tests)
 *  [Meetings](https://github.com/Jonathan204/COMP4350/wiki/Meetings)
