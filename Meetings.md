@@ -108,7 +108,7 @@
 * Participants: Everyone
 ### Topics Discussed
 * Pair programming
-* Set up testing framework
+* Setup testing framework
 ### March 19th, 2021
 * Time: 8:00pm - 1:00am
 * Participants: Everyone
