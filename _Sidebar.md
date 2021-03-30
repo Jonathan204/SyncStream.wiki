@@ -12,3 +12,4 @@
    *  [Acceptence Tests](https://github.com/Jonathan204/SyncStream/wiki/Acceptence-Tests)
    *  [Running Tests](https://github.com/Jonathan204/SyncStream/wiki/Running-Tests)
 *  [Meetings](https://github.com/Jonathan204/COMP4350/wiki/Meetings)
+*  [Code Styling](https://github.com/Jonathan204/COMP4350/wiki/Code-Styling)
