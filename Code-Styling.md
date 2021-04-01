@@ -8,7 +8,10 @@ Similarly the folder holding the component should have the same name and be capi
 &nbsp;&nbsp;&nbsp;&nbsp;src/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Component/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--Component.js
-     
+
+### Using State in render()
+Instead of having this.state.x used throughout the components render() function, at the beginning we use:  
+const { x } = this.state, this will make the code look cleaner by removing repeated this.state.x everywhere
 
 
 
