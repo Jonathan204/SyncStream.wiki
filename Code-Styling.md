@@ -13,5 +13,8 @@ Similarly the folder holding the component should have the same name and be capi
 Instead of having this.state.x used throughout the components render() function, at the beginning we use:  
 const { x } = this.state, this will make the code look cleaner by removing repeated this.state.x everywhere
 
+### Variable Naming
+All state or props variables should be in camelCase naming format  
+**NOTE: We exempt Spotify API data from this formatting to keep it easier to work with (eg. progress_ms, is_playing, etc.)**
 
 
