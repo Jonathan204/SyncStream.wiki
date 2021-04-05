@@ -122,3 +122,10 @@
 ### Topics Discussed
 * Pair programmed working on acceptance tests
 * Clean-up some of the github board for the end of sprint 3
+# Sprint 4
+### April 5th, 2021
+* Time: 3:30pm - 6:00pm
+* Participants: Everyone
+### Topics Discussed
+* Discussed any necessary changes left for sprint 4 evaluation
+* Worked on final project presentation
