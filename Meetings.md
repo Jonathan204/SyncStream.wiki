@@ -129,3 +129,9 @@
 ### Topics Discussed
 * Discussed any necessary changes left for sprint 4 evaluation
 * Worked on final project presentation
+### April 7th, 2021
+* Time: 3:30pm - 5:00pm
+* Participants: Everyone
+### Topics Discussed
+* Getting final presentation ready
+* Practiced our presentation
