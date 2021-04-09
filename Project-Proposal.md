@@ -36,6 +36,7 @@ Stakeholders for the project include:
  * As a user, I want to login to my SyncStream account.
  * As a user, I want to link my Spotify account to my SyncStream account.
  * As a user, I want to be able to logout from SyncStream.
+ * As a user I want to see my account information.
 ### Have an interactive map that displays users on it:  
  * As a user, I want to see myself on a map.
  * As a user, I want to see other people in the map.
